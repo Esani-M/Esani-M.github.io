@@ -1,3 +1,5 @@
+# Resume
+
 ### Education: 
   Kettering University, Flint, MI (July 2021 - December 2026)
   Bachelor of Science in Computer Science
