@@ -3,11 +3,11 @@
   Bachelor of Science in Computer Science
 
 ### Prior Work Experience:
-__July 2021 - June 2023*: Veoneer, Software Engineering Intern__  
+__July 2021 - June 2023: Veoneer, Software Engineering Intern__  
   - Responsibilities included writing code for automated detection of properly buckled seat belts, driver impairment, and distracted driving
   - Additionally plenty of Python scripting and research
 
-__June 2023 - December 2024*: Magna Electronics, Software/Optical Engineering Intern__
+__June 2023 - December 2024: Magna Electronics, Software/Optical Engineering Intern__
   - Old Veoneer team was acquired by Magna Electronics; many responsibilities remained unchanged.
   - New position involved more focus on developing automatic intoxicated and distracted driver detection systems
   - Additionally worked on interior radar validation & baselining using proprietary tools
