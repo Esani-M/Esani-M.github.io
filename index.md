@@ -23,8 +23,8 @@ __September 2025 - September 2026: Henry Ford Health Systems, Pathology Lab. Ass
 
 ### Co-Curriculars:
 - Treasurer, Chaplain, and Secretary of Technology for the Michigan Delta chapter of the Phi Delta Theta fraternity
-- Reported finances to the ~20 active members
-- Maintained ~$50,000 savings balance
+  - Reported finances to the ~20 active members
+  - Maintained ~$50,000 savings balance
 - Fraser High School CTE curriculum advisor for cybersecurity and computer science
 
 ### Skills:
